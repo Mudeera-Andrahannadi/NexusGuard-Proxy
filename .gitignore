@@ -1,0 +1,11 @@
+build/
+data/*.jsonl*
+*.class
+*.log
+.idea/
+.vscode/
+.DS_Store
+.env
+agent.md
+codex.md
+target/
